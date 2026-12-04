@@ -40,10 +40,6 @@ Passionate about generative AI and large-scale distributed systems.
 ![gcp](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
 ![aws](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
 
-## 📊 GitHub Stats
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=HankyStyle&layout=compact)
-
 ## 📫 Contact
 
 [Website](https://hankystyle.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/han-cheng-yu/) · hancheng.yu.cs@gmail.com
